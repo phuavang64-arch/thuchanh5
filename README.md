@@ -1,4 +1,4 @@
-# SysReport
+# SysReport - Phien ban chinh tren main
 
 ## 1. Giới thiệu
 SysReport là chương trình được viết bằng Bash Shell trên Linux. Chương trình có chức năng thu thập thông tin hệ thống và xuất thành báo cáo để người dùng theo dõi tình trạng hoạt động của máy tính.
