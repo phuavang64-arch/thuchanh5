@@ -91,4 +91,3 @@ tao_bao_cao() {
 tao_bao_cao
 
 echo "Da tao bao cao tai: $output_file"
-# THAY DOI TAM THOI DE THUC HANH GIT REVERT
