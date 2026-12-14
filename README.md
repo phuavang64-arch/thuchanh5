@@ -1,3 +1,6 @@
+# SysReport - Phien ban mang tren feature
+
+# Noi dung tu nhanh main va feature
 # SysReport - Phien ban chinh tren main
 
 ## 1. Giới thiệu

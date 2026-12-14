@@ -1,4 +1,5 @@
 
+
 #!/bin/bash
 
 # Tac gia: Vang A Phua
@@ -15,7 +16,6 @@ output_file="$1"
 
 # Ham tao bao cao
 tao_bao_cao() {
-
     echo "====================================" > "$output_file"
     echo "       BAO CAO THONG TIN HE THONG" >> "$output_file"
     echo "Tac gia: Vang A Phua" >> "$output_file"
@@ -68,7 +68,17 @@ tao_bao_cao() {
     done
 
     echo "" >> "$output_file"
-    echo "10. KIEM TRA DUNG LUONG O DIA" >> "$output_file"
+    echo "10. THONG TIN MANG" >> "$output_file"
+
+    echo "Dia chi IP va trang thai card mang:" >> "$output_file"
+    ip -br addr >> "$output_file"
+
+    echo "" >> "$output_file"
+    echo "Cac cong dang lang nghe:" >> "$output_file"
+    ss -tuln >> "$output_file"
+
+    echo "" >> "$output_file"
+    echo "11. KIEM TRA DUNG LUONG O DIA" >> "$output_file"
 
     # Lay phan tram su dung o dia
     phan_tram=$(df -P / | awk 'NR==2 {
@@ -76,11 +86,11 @@ tao_bao_cao() {
         print $5
     }')
 
-    # Dieu kien canh bao
+    # Kiem tra va canh bao
     if [ "$phan_tram" -gt 80 ]; then
-        echo "CANH BAO: O DIA DA SU DUNG ${phan_tram}%" | tee -a "$output_file"
+        echo "CANH BAO: O DIA SAP DAY (${phan_tram}%)" | tee -a "$output_file"
     else
-        echo "O DIA DANG HOAT DONG BINH THUONG: ${phan_tram}%" | tee -a "$output_file"
+        echo "O DIA ON DINH (${phan_tram}%)" | tee -a "$output_file"
     fi
 
     echo "" >> "$output_file"
