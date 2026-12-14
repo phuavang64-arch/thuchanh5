@@ -19,3 +19,5 @@ Khác biệt chính: MIT linh hoạt hơn khi sử dụng mã nguồn trong ph�
 - Ubuntu: GNU GPL và nhiều giấy phép mã nguồn mở khác nhau.
 - Git: GNU GPL phiên bản 2 (GPL-2.0).
 - GNU Bash: GNU GPL phiên bản 3 (GPL-3.0).
+
+CPU temperature reporting is proposed as a future enhancement.
